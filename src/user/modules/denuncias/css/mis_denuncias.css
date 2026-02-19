@@ -1,0 +1,334 @@
+/* src/user/modules/denuncias/mis_denuncias.css */
+
+:root {
+    --mis-denuncias-primary: #FF6B35;
+    --mis-denuncias-secondary: #2A9D8F;
+    --mis-denuncias-dark: #264653;
+    --mis-denuncias-light: #F8F9FA;
+    --mis-denuncias-gray: #6C757D;
+    --mis-denuncias-gray-light: #E9ECEF;
+}
+
+.mis-denuncias-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Encabezado de la página */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--mis-denuncias-gray-light);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.page-header h1 {
+    font-size: 1.8rem;
+    color: var(--mis-denuncias-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+/* Botón nueva denuncia */
+.btn-nueva {
+    background: var(--mis-denuncias-primary);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: all 0.3s;
+    font-size: 0.95rem;
+}
+
+.btn-nueva:hover {
+    background: #e55a2b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 107, 53, 0.3);
+}
+
+/* Lista de denuncias */
+.denuncias-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Tarjeta de denuncia */
+.denuncia-card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border-left: 4px solid #ddd;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.denuncia-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+/* Estados de la denuncia */
+.denuncia-card.pendiente { border-left-color: #f39c12; }
+.denuncia-card.asignada { border-left-color: #3498db; }
+.denuncia-card.en_camino { border-left-color: #9b59b6; }
+.denuncia-card.resuelta { border-left-color: #27ae60; }
+
+/* Header de la tarjeta */
+.denuncia-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.denuncia-info h3 {
+    margin: 0 0 5px 0;
+    color: var(--mis-denuncias-dark);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.denuncia-codigo {
+    font-weight: bold;
+    color: var(--mis-denuncias-secondary);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.denuncia-codigo i {
+    font-size: 0.8rem;
+}
+
+/* Estado de la denuncia */
+.denuncia-estado {
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.estado-pendiente { 
+    background: #fef9e7; 
+    color: #f39c12; 
+}
+
+.estado-asignada { 
+    background: #ebf5fb; 
+    color: #3498db; 
+}
+
+.estado-en_camino { 
+    background: #f4ecf7; 
+    color: #9b59b6; 
+}
+
+.estado-resuelta { 
+    background: #eafaf1; 
+    color: #27ae60; 
+}
+
+/* Descripción */
+.denuncia-card p {
+    color: var(--mis-denuncias-gray);
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+/* Detalles de la denuncia */
+.denuncia-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-item label {
+    font-weight: 600;
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.detail-item label i {
+    font-size: 0.8rem;
+}
+
+.detail-item span {
+    color: var(--mis-denuncias-dark);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Acciones de la denuncia */
+.denuncia-acciones {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    flex-wrap: wrap;
+}
+
+.btn-accion {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.btn-ver { 
+    background: #e3f2fd; 
+    color: #1976d2; 
+}
+
+.btn-ver:hover { 
+    background: #bbdefb; 
+    color: #0d47a1; 
+}
+
+.btn-seguimiento { 
+    background: #fff3e0; 
+    color: #f57c00; 
+}
+
+.btn-seguimiento:hover { 
+    background: #ffe0b2; 
+    color: #e65100; 
+}
+
+/* Sin denuncias */
+.sin-denuncias {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.sin-denuncias i {
+    font-size: 4rem;
+    color: #ddd;
+    margin-bottom: 20px;
+    opacity: 0.7;
+}
+
+.sin-denuncias h3 {
+    color: var(--mis-denuncias-gray);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.sin-denuncias p {
+    color: #888;
+    margin-bottom: 20px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .mis-denuncias-container {
+        padding: 0 15px;
+        margin: 20px auto;
+    }
+    
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .denuncia-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .denuncia-details {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+    
+    .denuncia-acciones {
+        flex-direction: column;
+    }
+    
+    .btn-accion {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .denuncia-info h3 {
+        font-size: 1.1rem;
+    }
+    
+    .sin-denuncias {
+        padding: 40px 15px;
+    }
+    
+    .sin-denuncias i {
+        font-size: 3rem;
+    }
+}
+
+/* Animaciones */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.denuncia-card {
+    animation: slideIn 0.3s ease-out forwards;
+}

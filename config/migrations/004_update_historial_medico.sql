@@ -1,0 +1,11 @@
+-- Migration 004: Añadir columnas usadas por el módulo médico
+ALTER TABLE historial_medico
+  ADD COLUMN IF NOT EXISTS peso DECIMAL(5,2) DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS temperatura DECIMAL(5,2) DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS estado_salud VARCHAR(100) DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS proxima_cita DATE DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS costo DECIMAL(10,2) DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS id_usuario VARCHAR(50) DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS fecha_actualizacion TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP() ON UPDATE CURRENT_TIMESTAMP();
+
+-- Nota: ejecutar este archivo en la base de datos (phpMyAdmin o CLI)

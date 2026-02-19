@@ -1,0 +1,49 @@
+/* Estilos para pantalla de bienvenida */
+#welcome-overlay {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+#welcome-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.welcome-inner {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding: 18px 28px;
+}
+
+.welcome-logo img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    transform-origin: center left;
+    transition: transform 0.5s cubic-bezier(.22,.9,.29,1), width 0.5s, height 0.5s;
+}
+
+.welcome-text { opacity: 0; transform: translateY(6px); transition: opacity 0.35s ease, transform 0.35s ease; }
+.welcome-name { font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 2rem; margin: 0; color: #263238; }
+.welcome-sub { margin: 6px 0 0 0; color: #6b7280; font-size: 1rem; }
+
+/* Estado después del movimiento: logo pequeño a la izquierda y texto visible */
+.welcome-logo.moved img { transform: translateX(-18px) scale(0.5); width: 72px; height: 72px; border-radius: 10px; }
+.welcome-text.visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 640px) {
+    .welcome-inner { gap: 12px; }
+    .welcome-name { font-size: 1.3rem }
+    .welcome-logo img { width: 96px; height: 96px }
+    .welcome-logo.moved img { width: 52px; height: 52px }
+}

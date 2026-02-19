@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ven y Conócenos - Refugio Snow Soldier</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/welcome.css">
+</head>
+<body>
+    <!-- Welcome overlay -->
+    <div id="welcome-overlay" aria-hidden="true">
+        <div class="welcome-inner">
+            <div class="welcome-logo" id="welcomeLogo">
+                <img src="images/logo.png" alt="logo">
+            </div>
+            <div class="welcome-text" id="welcomeText">
+                <h1 class="welcome-name">Snow Soldier</h1>
+                <p class="welcome-sub">Ven y Conócenos</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- HEADER -->
+    <header>
+        <div class="container header-container">
+            <a href="../auth/login.php" class="logo">
+                <img src="images/logo.png" alt="Snow Soldier Refugio" style="height: 60px;">
+                <div class="logo-text">Refugio<span> Snow Soldier</span></div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="../auth/login.php">Inicio</a></li>
+                    <li><a href="#visitanos">Visítanos</a></li>
+                    <li><a href="#experiencias">Experiencias</a></li>
+                    <li><a href="#actividades">Actividades</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION - Ven y Conócenos -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Ven y Conoce Nuestro Refugio</h1>
+            <p>Te invitamos a vivir una experiencia única: conoce de cerca nuestro trabajo, interactúa con nuestros peludos y descubre cómo puedes ser parte de esta familia. ¡Te esperamos con los brazos abiertos!</p>
+            <div class="hero-buttons">
+                <a href="#visitanos" class="btn btn-primary">Planifica Tu Visita</a>
+                <a href="#actividades" class="btn btn-secondary">Actividades Especiales</a>
+                <a href="#contacto" class="btn btn-light">Agenda Tu Visita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN VISÍTANOS -->
+    <section class="intro" id="visitanos">
+        <div class="container">
+            <h2 class="section-title">Nuestro Refugio Te Espera</h2>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h3>Una Experiencia que Cambia Vidas</h3>
+                    <p>Visitar nuestro refugio es más que un simple paseo: es una oportunidad para conectar con animales rescatados, conocer sus historias de superación y ser testigo del amor incondicional que cada uno de ellos tiene para dar.</p>
+                    <p>Nuestras instalaciones están diseñadas para el bienestar de los animales y la comodidad de nuestros visitantes. Contamos con áreas de esparcimiento, zonas de interacción segura y espacios educativos.</p>
+                    
+                    <div class="urgent-banner" style="margin: 25px 0;">
+                        <h3><i class="fas fa-calendar-alt"></i> Horarios de Visita</h3>
+                        <p><strong>Martes a Viernes:</strong> 9:00 AM - 5:00 PM</p>
+                        <p><strong>Sábados y Domingos:</strong> 10:00 AM - 6:00 PM</p>
+                        <p><strong>Lunes:</strong> Cerrado por mantenimiento</p>
+                        <p><em>No se requiere cita previa, pero sí recomendamos agendar para grupos mayores a 5 personas.</em></p>
+                    </div>
+                </div>
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Instalaciones del refugio">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCIAS SECTION -->
+    <section class="animals" id="experiencias">
+        <div class="container">
+            <h2 class="section-title">Experiencias Únicas</h2>
+            <p style="text-align: center; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Ofrecemos diferentes formas de vivir la experiencia Snow Soldier. Elige la que más se adapte a ti:</p>
+            
+            <div class="cta-cards">
+                <!-- Experiencia 1 -->
+                <div class="cta-card">
+                    <div class="cta-icon"><i class="fas fa-paw"></i></div>
+                    <h3>Visita Guiada</h3>
+                    <p>Recorre nuestro refugio acompañado por un voluntario que te contará las historias de nuestros peludos y te mostrará nuestro trabajo diario.</p>
+                    <ul style="text-align: left; margin: 15px 0; padding-left: 20px;">
+                        <li>Duración: 1.5 horas</li>
+                        <li>Ideal para: Familias y personas individuales</li>
+                        <li>Costo: Donación voluntaria</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary">Reservar Visita</a>
+                </div>
+                
+                <!-- Experiencia 2 -->
+                <div class="cta-card">
+                    <div class="cta-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Voluntariado por un Día</h3>
+                    <p>Vive la experiencia completa ayudando en nuestras actividades diarias: alimentación, paseos, limpieza y mucho cariño.</p>
+                    <ul style="text-align: left; margin: 15px 0; padding-left: 20px;">
+                        <li>Duración: 4 horas</li>
+                        <li>Ideal para: Adultos y jóvenes mayores de 16</li>
+                        <li>Incluye: Capacitación básica y certificado</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary">Ser Voluntario por un Día</a>
+                </div>
+                
+                <!-- Experiencia 3 -->
+                <div class="cta-card">
+                    <div class="cta-icon"><i class="fas fa-school"></i></div>
+                    <h3>Visita Escolar/Grupal</h3>
+                    <p>Programa educativo para escuelas, empresas o grupos. Charlas sobre tenencia responsable y actividades de interacción segura.</p>
+                    <ul style="text-align: left; margin: 15px 0; padding-left: 20px;">
+                        <li>Duración: 2-3 horas</li>
+                        <li>Ideal para: Grupos de 10-40 personas</li>
+                        <li>Requerido: Reservación previa</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary">Solicitar para Grupo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACTIVIDADES ESPECIALES -->
+    <section class="stories" id="actividades">
+        <div class="container">
+            <h2 class="section-title">Actividades Especiales</h2>
+            <p style="text-align: center; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Eventos y actividades que organizamos regularmente para nuestros visitantes:</p>
+            
+            <div class="stories-slider">
+                <!-- Actividad 1 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Paseo con perros del refugio">
+                    </div>
+                    <div class="story-content">
+                        <h3>Paseos de Fin de Semana</h3>
+                        <p><strong>Último sábado de cada mes</strong><br>
+                        Únete a nuestro paseo grupal por el parque cercano. Ayudas a ejercitar a nuestros peludos y pasas una mañana increíble.</p>
+                        <p><i class="fas fa-clock"></i> 9:00 AM - 12:00 PM</p>
+                        <a href="#contacto" class="btn btn-secondary">Inscribirme</a>
+                    </div>
+                </div>
+                
+                <!-- Actividad 2 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Taller educativo con niños">
+                    </div>
+                    <div class="story-content">
+                        <h3>Talleres Educativos</h3>
+                        <p><strong>Primer domingo de cada mes</strong><br>
+                        Talleres sobre tenencia responsable, lenguaje canino y cuidados básicos para mascotas. Para todas las edades.</p>
+                        <p><i class="fas fa-clock"></i> 10:00 AM - 1:00 PM</p>
+                        <a href="#contacto" class="btn btn-secondary">Más Información</a>
+                    </div>
+                </div>
+                
+                <!-- Actividad 3 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1554456854-55a089fd4cb2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Día de fotografía con los perros">
+                    </div>
+                    <div class="story-content">
+                        <h3>Día de Fotografía</h3>
+                        <p><strong>15 de cada mes</strong><br>
+                        Ven con tu cámara y toma fotos profesionales de nuestros peludos. Las mejores imágenes ayudan en su adopción.</p>
+                        <p><i class="fas fa-clock"></i> 2:00 PM - 5:00 PM</p>
+                        <a href="#contacto" class="btn btn-secondary">Participar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER DE RECOMENDACIONES -->
+    <section class="urgent">
+        <div class="container">
+            <div class="urgent-banner" style="background-color: #E9F5F4; border-left: 5px solid var(--secondary);">
+                <h2><i class="fas fa-info-circle"></i> Recomendaciones para Tu Visita</h2>
+                <div class="help-options" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 20px;">
+                    <div class="help-option" style="border-top: 4px solid var(--primary);">
+                        <h3><i class="fas fa-tshirt"></i> Vestimenta</h3>
+                        <p>Usa ropa cómoda y zapatos cerrados. Evita prendas muy sueltas que puedan engancharse.</p>
+                    </div>
+                    <div class="help-option" style="border-top: 4px solid var(--primary);">
+                        <h3><i class="fas fa-child"></i> Niños</h3>
+                        <p>Los menores deben estar siempre acompañados por un adulto y seguir las instrucciones del personal.</p>
+                    </div>
+                    <div class="help-option" style="border-top: 4px solid var(--primary);">
+                        <h3><i class="fas fa-camera"></i> Fotografías</h3>
+                        <p>¡Puedes tomar fotos! Etiquétanos en redes sociales para ayudarnos a difundir nuestro trabajo.</p>
+                    </div>
+                    <div class="help-option" style="border-top: 4px solid var(--primary);">
+                        <h3><i class="fas fa-gift"></i> Donaciones</h3>
+                        <p>Puedes traer alimento, juguetes o cobijas. Cada contribución hace la diferencia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS DE VISITANTES -->
+    <section class="help">
+        <div class="container">
+            <h2 class="section-title">Lo Que Dicen Nuestros Visitantes</h2>
+            <div class="animal-grid">
+                <!-- Testimonio 1 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Visitante del refugio">
+                    </div>
+                    <div class="animal-info">
+                        <h3>María González</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Primera Visita</span>
+                            <span class="animal-tag">Familiar</span>
+                        </div>
+                        <p>"Vinimos con mis hijos y fue una experiencia maravillosa. El personal es increíblemente amable y los perros están muy bien cuidados. Volveremos pronto."</p>
+                        <div style="color: #FFD700; margin-top: 10px;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonio 2 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Visitante voluntario">
+                    </div>
+                    <div class="animal-info">
+                        <h3>Carlos Rodríguez</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Voluntario</span>
+                            <span class="animal-tag">Recurrente</span>
+                        </div>
+                        <p>"He sido voluntario por un día varias veces. La organización es excelente y ver la diferencia que hacemos en la vida de estos animales es increíble."</p>
+                        <div style="color: #FFD700; margin-top: 10px;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonio 3 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Visitante de taller">
+                    </div>
+                    <div class="animal-info">
+                        <h3>Ana Martínez</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Taller Educativo</span>
+                            <span class="animal-tag">Docente</span>
+                        </div>
+                        <p>"Traje a mi clase de 5to grado. Los talleres educativos son excelentes y los niños aprendieron mucho sobre tenencia responsable. ¡Muy recomendado!"</p>
+                        <div style="color: #FFD700; margin-top: 10px;">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO SECTION -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">¿Listo para Visitarnos?</h2>
+            
+            <div class="contact-container">
+                <div class="contact-form">
+                    <h3>Agenda Tu Visita</h3>
+                    <p>Completa este formulario para reservar tu visita, taller o actividad especial. Te contactaremos para confirmar los detalles.</p>
+                    
+                    <form id="visitForm">
+                        <div class="form-group">
+                            <label for="visitName">Nombre completo</label>
+                            <input type="text" id="visitName" class="form-control" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitEmail">Correo electrónico</label>
+                            <input type="email" id="visitEmail" class="form-control" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitType">Tipo de Visita</label>
+                            <select id="visitType" class="form-control" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="guiada">Visita Guiada Individual/Familiar</option>
+                                <option value="voluntario">Voluntariado por un Día</option>
+                                <option value="grupal">Visita Grupal/Escolar</option>
+                                <option value="actividad">Actividad Especial (Paseo/Taller)</option>
+                                <option value="fotografia">Día de Fotografía</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitDate">Fecha Preferida</label>
+                            <input type="date" id="visitDate" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitPeople">Número de Personas</label>
+                            <input type="number" id="visitPeople" class="form-control" min="1" max="50" value="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitMessage">Mensaje Adicional</label>
+                            <textarea id="visitMessage" class="form-control" rows="4" placeholder="Comentarios, preguntas o necesidades especiales..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Solicitar Visita</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Antolín del Campo, El Tirano, Calle Libertad</p>
+                            <p><a href="#" style="color: var(--primary);">Ver en Google Maps <i class="fas fa-external-link-alt"></i></a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h3>Teléfono para Visitas</h3>
+                            <p>+58 422 1955860</p>
+                            <p><small>Lunes a Viernes 9am-5pm</small></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3>Email para Reservaciones</h3>
+                            <p>visitas@snowsoldier.org</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-car"></i></div>
+                        <div>
+                            <h3>Estacionamiento</h3>
+                            <p>Contamos con estacionamiento gratuito para visitantes. Espacios limitados para grupos grandes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="urgent-banner" style="margin-top: 20px; background-color: #FFF3E0; border-left: 5px solid #FF6B35;">
+                        <h4><i class="fas fa-exclamation-circle"></i> Importante</h4>
+                        <p>Para grupos mayores a 10 personas, es obligatorio reservar con al menos 72 horas de anticipación. Los menores de edad deben estar acompañados por un adulto responsable.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Snow<span style="color: var(--primary)">Soldier</span></div>
+                    <p>Te invitamos a visitarnos y ser parte de la familia Snow Soldier. Juntos podemos hacer la diferencia en la vida de nuestros peludos.</p>
+                    <div class="social-icons" style="margin-top: 20px;">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Explora Más</h4>
+                    <ul>
+                        <li><a href="../auth/login.php">Inicio</a></li>
+                        <li><a href="#visitanos">Visítanos</a></li>
+                        <li><a href="#experiencias">Experiencias</a></li>
+                        <li><a href="#actividades">Actividades</a></li>
+                        <li><a href="#contacto">Agendar Visita</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Horarios de Visita</h4>
+                    <p><i class="fas fa-clock" style="margin-right: 10px;"></i> Martes a Viernes: 9am-5pm</p>
+                    <p><i class="fas fa-clock" style="margin-right: 10px;"></i> Sábados y Domingos: 10am-6pm</p>
+                    <p><i class="fas fa-clock" style="margin-right: 10px;"></i> Lunes: Cerrado</p>
+                    <p style="margin-top: 15px;"><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Antolín del Campo, El Tirano</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Snow Soldier Refugio. Todos los derechos reservados.</p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">Desarrollado con ❤️ por Ing. Oscar Franco</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/welcome.js" defer></script>
+    <script src="js/script.js" defer></script>
+    
+    <!-- Script específico para esta página -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Formulario de visita
+            const visitForm = document.getElementById('visitForm');
+            if (visitForm) {
+                visitForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('visitName').value;
+                    const visitType = document.getElementById('visitType').options[document.getElementById('visitType').selectedIndex].text;
+                    
+                    alert(`¡Gracias ${name}! Hemos recibido tu solicitud para ${visitType}. Te contactaremos en 24-48 horas para confirmar los detalles.`);
+                    visitForm.reset();
+                });
+            }
+            
+            // Botón de menú móvil
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mainMenu = document.getElementById('mainMenu');
+            
+            if (mobileMenuBtn && mainMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    if (mainMenu.style.display === 'flex') {
+                        mainMenu.style.display = 'none';
+                    } else {
+                        mainMenu.style.display = 'flex';
+                        mainMenu.style.flexDirection = 'column';
+                        mainMenu.style.position = 'absolute';
+                        mainMenu.style.top = '100%';
+                        mainMenu.style.left = '0';
+                        mainMenu.style.right = '0';
+                        mainMenu.style.backgroundColor = 'white';
+                        mainMenu.style.padding = '20px';
+                        mainMenu.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                    }
+                });
+            }
+            
+            // Smooth scroll para enlaces internos
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') !== '#') {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href');
+                        if (targetId === '#') return;
+                        
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                            
+                            // Cerrar menú móvil si está abierto
+                            if (mainMenu && mainMenu.style.display === 'flex') {
+                                mainMenu.style.display = 'none';
+                            }
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

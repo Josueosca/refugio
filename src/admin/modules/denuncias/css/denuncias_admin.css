@@ -1,0 +1,655 @@
+/* src/admin/modules/denuncias/css/denuncias_admin.css */
+
+/* CONTENEDOR PRINCIPAL DE DENUNCIAS */
+.denuncias-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+.denuncia-detalle-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+/* HEADER DE PÁGINA */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.page-header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.page-header h1 i {
+    color: var(--primary);
+}
+
+/* TABLA DE DENUNCIAS MEJORADA */
+.tabla {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tabla thead {
+    background: linear-gradient(135deg, var(--dark), #2c3e50);
+}
+
+.tabla th {
+    padding: 16px 14px;
+    text-align: left;
+    font-weight: 600;
+    color: white;
+    font-size: 0.85rem;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    transition: background 0.3s ease;
+}
+
+.tabla th:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.tabla th:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 20%;
+    height: 60%;
+    width: 1px;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.tabla tbody tr {
+    transition: all 0.25s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.tabla tbody tr:hover {
+    background: linear-gradient(90deg, rgba(255, 107, 53, 0.03), rgba(255, 107, 53, 0.08));
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: relative;
+}
+
+.tabla tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.tabla tbody tr:nth-child(even):hover {
+    background: linear-gradient(90deg, rgba(255, 107, 53, 0.05), rgba(255, 107, 53, 0.1));
+}
+
+.tabla td {
+    padding: 14px 14px;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+    position: relative;
+}
+
+.tabla td:first-child {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+.tabla td:last-child {
+    min-width: 280px;
+}
+
+/* Celdas de estado con badges */
+.tabla td:nth-child(6) {
+    font-weight: 600;
+}
+
+/* ESTADOS DE DENUNCIA */
+.estado-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    min-width: 85px;
+    text-align: center;
+}
+
+.estado-pendiente {
+    background: linear-gradient(135deg, #ffeed9, #ffd8a8);
+    color: #d35400;
+    border: 1px solid #ffd8a8;
+}
+
+.estado-asignada {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1565c0;
+    border: 1px solid #bbdefb;
+}
+
+.estado-en_camino {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+.estado-resuelta {
+    background: linear-gradient(135deg, #f1f8e9, #dcedc8);
+    color: #689f38;
+    border: 1px solid #dcedc8;
+}
+
+.estado-rechazada {
+    background: linear-gradient(135deg, #f8d7da, #f1b0b7);
+    color: #721c24;
+    border: 1px solid #f1b0b7;
+}
+
+/* BOTONES DE ACCIÓN MEJORADOS */
+.accion-btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px;
+    min-width: 90px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.accion-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.accion-btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.accion-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Botón Ver */
+.accion-btn:not([data-accion]) {
+    background: linear-gradient(135deg, var(--primary), #ff8e53);
+    color: white;
+    border: 1px solid var(--primary);
+}
+
+.accion-btn:not([data-accion]):hover {
+    background: linear-gradient(135deg, #e55a2b, #ff7a40);
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+/* Botón Asignar */
+.accion-btn[data-accion="asignada"] {
+    background: linear-gradient(135deg, #17a2b8, #20c997);
+    color: white;
+    border: 1px solid #17a2b8;
+}
+
+.accion-btn[data-accion="asignada"]:hover {
+    background: linear-gradient(135deg, #138496, #1ca87e);
+    box-shadow: 0 4px 12px rgba(23, 162, 184, 0.3);
+}
+
+/* Botón En camino */
+.accion-btn[data-accion="en_camino"] {
+    background: linear-gradient(135deg, #007bff, #339af0);
+    color: white;
+    border: 1px solid #007bff;
+}
+
+.accion-btn[data-accion="en_camino"]:hover {
+    background: linear-gradient(135deg, #0069d9, #228be6);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+/* Botón Resuelta */
+.accion-btn[data-accion="resuelta"] {
+    background: linear-gradient(135deg, #28a745, #40c057);
+    color: white;
+    border: 1px solid #28a745;
+}
+
+.accion-btn[data-accion="resuelta"]:hover {
+    background: linear-gradient(135deg, #218838, #37b24d);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+/* Botón Rechazada */
+.accion-btn[data-accion="rechazada"] {
+    background: linear-gradient(135deg, #dc3545, #e74c3c);
+    color: white;
+    border: 1px solid #dc3545;
+}
+
+.accion-btn[data-accion="rechazada"]:hover {
+    background: linear-gradient(135deg, #c82333, #d62c1a);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+.accion-btn[data-accion]:not([data-accion="ver"]) {
+    min-width: 90px;
+    justify-content: center;
+}
+
+/* Íconos en botones */
+.accion-btn::after {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 0.85em;
+}
+
+.accion-btn:not([data-accion])::after {
+    content: " ";
+}
+
+.accion-btn[data-accion="asignada"]::after {
+    content: " ";
+}
+
+.accion-btn[data-accion="en_camino"]::after {
+    content: " ";
+}
+
+.accion-btn[data-accion="resuelta"]::after {
+    content: " ";
+}
+
+.accion-btn[data-accion="rechazada"]::after {
+    content: " ";
+}
+
+/* DETALLE DE DENUNCIA */
+.detalle-section {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.detalle-section:last-child {
+    border-bottom: none;
+}
+
+.detalle-section h2 {
+    font-size: 1.3rem;
+    color: var(--dark);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.detalle-section h2 i {
+    color: var(--primary);
+}
+
+.detalle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.detalle-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary);
+}
+
+.detalle-item strong {
+    display: block;
+    color: var(--dark);
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detalle-item p {
+    color: #333;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* GALERÍA DE FOTOS */
+.fotos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.foto-item {
+    width: 100%;
+    height: 130px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foto-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.foto-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto-item i {
+    font-size: 2.5rem;
+    color: var(--gray);
+}
+
+/* CONTROLES DE ADMIN */
+.controls-panel {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    border: 1px solid #e9ecef;
+}
+
+.controls-panel label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 0.95rem;
+}
+
+.controls-panel textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 0.9rem;
+    resize: vertical;
+    transition: border-color 0.2s;
+}
+
+.controls-panel textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.acciones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* BOTÓN VOLVER */
+.btn-volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: var(--gray);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    margin-top: 20px;
+}
+
+.btn-volver:hover {
+    background: #5a6268;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* MENSAJES */
+.mensaje-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #dc3545;
+    font-size: 0.9rem;
+}
+
+.mensaje-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #28a745;
+    font-size: 0.9rem;
+}
+
+/* Efecto de separador entre filas */
+.tabla tbody tr:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    right: 20px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e0e0e0, transparent);
+}
+
+/* Efecto de carga suave para filas */
+.tabla tbody tr {
+    animation: fadeInRow 0.5s ease-out forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.tabla tbody tr:nth-child(1) { animation-delay: 0.05s; }
+.tabla tbody tr:nth-child(2) { animation-delay: 0.1s; }
+.tabla tbody tr:nth-child(3) { animation-delay: 0.15s; }
+.tabla tbody tr:nth-child(4) { animation-delay: 0.2s; }
+.tabla tbody tr:nth-child(5) { animation-delay: 0.25s; }
+.tabla tbody tr:nth-child(6) { animation-delay: 0.3s; }
+.tabla tbody tr:nth-child(7) { animation-delay: 0.35s; }
+.tabla tbody tr:nth-child(8) { animation-delay: 0.4s; }
+
+@keyframes fadeInRow {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Scroll suave para tablas grandes */
+.tabla-container {
+    max-height: 70vh;
+    overflow-y: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.tabla-container::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.tabla-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, var(--primary), #ff8e53);
+    border-radius: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #e55a2b, #ff7a40);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .denuncias-container,
+    .denuncia-detalle-container {
+        margin: 15px auto;
+        padding: 15px;
+        border-radius: 8px;
+    }
+    
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .tabla {
+        display: block;
+        overflow-x: auto;
+        font-size: 0.85rem;
+        border-radius: 8px;
+    }
+    
+    .tabla th,
+    .tabla td {
+        padding: 12px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .tabla th {
+        padding: 14px 10px;
+        font-size: 0.8rem;
+    }
+    
+    .accion-btn {
+        padding: 7px 12px;
+        font-size: 0.75rem;
+        min-width: 80px;
+        margin: 1px;
+    }
+    
+    .accion-btn[data-accion]:not([data-accion="ver"]) {
+        min-width: 70px;
+    }
+    
+    .estado-badge {
+        padding: 3px 10px;
+        font-size: 0.7rem;
+        min-width: 75px;
+    }
+    
+    .detalle-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .fotos-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    }
+    
+    .foto-item {
+        height: 110px;
+    }
+    
+    .acciones-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .controls-panel {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .denuncias-container,
+    .denuncia-detalle-container {
+        padding: 12px;
+    }
+    
+    .tabla {
+        font-size: 0.8rem;
+    }
+    
+    .accion-btn {
+        padding: 5px 8px;
+        font-size: 0.75rem;
+        min-width: 70px;
+    }
+    
+    .estado-badge {
+        font-size: 0.7rem;
+        padding: 3px 8px;
+        min-width: 65px;
+    }
+    
+    .fotos-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 10px;
+    }
+    
+    .foto-item {
+        height: 100px;
+    }
+}

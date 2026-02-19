@@ -1,0 +1,238 @@
+/* SIDEBAR BÁSICO Y FUNCIONAL */
+.sidebar {
+    width: 260px;
+    background: #264653;
+    color: white;
+    position: fixed;
+    height: 100vh;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    transition: transform 0.3s ease;
+    overflow-y: auto;
+}
+
+.sidebar-logo {
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.sidebar-logo img {
+    height: 50px;
+    width: auto;
+}
+
+.logo-text h2 {
+    font-size: 1.2rem;
+    margin: 0;
+    color: white;
+}
+
+.logo-text p {
+    font-size: 0.8rem;
+    margin: 5px 0 0 0;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.sidebar-nav {
+    padding: 20px 0;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: background 0.2s;
+    border-left: 3px solid transparent;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-left-color: #FF6B35;
+}
+
+.nav-item i {
+    width: 24px;
+    margin-right: 10px;
+    font-size: 1rem;
+}
+
+.nav-text {
+    font-size: 0.9rem;
+}
+
+.badge {
+    background: #FF6B35;
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 6px;
+    border-radius: 10px;
+    margin-left: auto;
+}
+
+/* BOTÓN MÓVIL SIMPLE */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #264653;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* OVERLAY MÓVIL */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+/* RESPONSIVE SIMPLE */
+@media (max-width: 768px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    
+    .sidebar.active {
+        transform: translateX(0);
+    }
+    
+    .sidebar-overlay.active {
+        display: block;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .main-header,
+    .main-content,
+    .main-footer {
+        margin-left: 0 !important;
+    }
+}
+/* En estilos.css - AGREGAR esto al final */
+
+/* RESPONSIVE PARA TELÉFONO */
+@media (max-width: 768px) {
+    /* Ajustar el contenido principal */
+    .main-content {
+        margin-left: 0 !important;
+        padding: 15px !important;
+        width: 100% !important;
+        min-height: auto !important;
+    }
+    
+    /* Ajustar header */
+    .main-header {
+        margin-left: 0 !important;
+        padding: 0 15px !important;
+        height: 60px !important;
+        position: fixed !important;
+        top: 0 !important;
+        width: 100% !important;
+        z-index: 100 !important;
+    }
+    
+    /* Ajustar footer */
+    .main-footer {
+        margin-left: 0 !important;
+        padding: 15px !important;
+        width: 100% !important;
+    }
+    
+    /* Ajustar grid de stats */
+    .stats-grid {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+        margin-top: 60px !important; /* Para no chocar con header fijo */
+    }
+    
+    /* Ajustar grid de módulos */
+    .modules-grid {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+    }
+    
+    /* Ajustar tarjetas */
+    .stat-card,
+    .module-card,
+    .activity-card {
+        padding: 20px !important;
+    }
+    
+    .stat-value {
+        font-size: 1.8rem !important;
+    }
+    
+    /* Ajustar títulos */
+    .page-title h1 {
+        font-size: 1.2rem !important;
+    }
+    
+    .page-title p {
+        font-size: 0.8rem !important;
+    }
+    
+    .section-title {
+        font-size: 1.1rem !important;
+        margin-bottom: 15px !important;
+    }
+    
+    /* Ocultar info de usuario en móvil */
+    .user-info h4,
+    .user-info p {
+        display: none !important;
+    }
+    
+    /* Botón hamburguesa visible */
+    .mobile-menu-btn {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: #264653;
+        cursor: pointer;
+    }
+}
+
+/* Pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .main-content {
+        padding: 10px !important;
+    }
+    
+    .main-header {
+        padding: 0 10px !important;
+        height: 55px !important;
+    }
+    
+    .user-avatar {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 0.9rem !important;
+    }
+    
+    .notification-btn {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 1rem !important;
+    }
+}

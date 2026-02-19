@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Soldier - Hogar de Segunda Oportunidad</title>
+    <!-- Comentario: Archivo principal de la web. Incluye estilos en línea y scripts simples.
+       
+    He añadido comentarios en español para ayudar a entender la estructura sin modificar lógica. -->
+    <link rel="stylesheet" href="public/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    
+</head>
+<body>
+    <!-- Welcome overlay: logo al centro que se mueve y muestra nombre + Bienvenido -->
+    <div id="welcome-overlay" aria-hidden="true">
+        <div class="welcome-inner">
+            <div class="welcome-logo" id="welcomeLogo">
+                <img src="public/images/logo.png" alt="logo">
+            </div>
+            <div class="welcome-text" id="welcomeText">
+                <h1 class="welcome-name">Snow Soldier</h1>
+                <p class="welcome-sub">Bienvenido</p>
+            </div>
+        </div>
+    </div>
+    <link rel="stylesheet" href="public/css/welcome.css">
+    <script src="public/js/welcome.js" defer></script>
+    <!-- HEADER -->
+    <!-- Comentario: Contiene logo, botón de menú móvil y navegación principal -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                
+                <img src="../proyecto-refugio/public/images/logo.png" alt="Mi Refugio Canino" style="height: 60px;">
+                <div class="logo-text">Snow<span>  Soldier</span></div>
+<!-- Nota: Aquí se usa un logo con imagen; existe una versión alternativa (icon + texto) que quedó comentada más abajo. -->
+</a>
+
+             <!-- HEADER   <div class="logo-icon"><i class="fas fa-paw"></i></div>
+                <div class="logo-text">Refugio<span>Canino</span></div>-->  
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="auth/login.php">Iniciar sesión</a></li>
+                    <li><a href="#adoptar">Adoptar</a></li>
+                    <li><a href="#voluntariado">Voluntariado</a></li>
+                    <li><a href="#donar">Donar</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Rescatamos, Rehabilitamos y Encontramos Hogares</h1>
+            <p>Cada vida merece una segunda oportunidad. En nuestro refugio, trabajamos para rescatar perros en situación de vulnerabilidad y encontrarles familias llenas de amor.</p>
+            <div class="hero-buttons">
+                <a href="#adoptar" class="btn btn-primary">¡Adopta!</a>
+                <a href="#donar" class="btn btn-secondary">Dona Ahora</a>
+                <a href="#voluntariado" class="btn btn-light">Hazte Voluntario</a>
+            </div>
+            <!-- Nota: los botones enlazan a secciones internas; el scroll suave está implementado al final del documento -->
+        </div>
+    </section>
+
+    <!-- INTRO SECTION -->
+    <section class="intro">
+        <div class="container">
+            <h2 class="section-title">¿Quiénes Somos?</h2>
+            <div class="intro-content">
+                <div class="intro-text">
+                    <p>Somos una organización sin fines de lucro comprometida con el bienestar animal desde 2015. Nuestra misión es rescatar perros en situación de calle, maltrato o abandono, rehabilitarlos física y emocionalmente, y encontrarles hogares permanentes y responsables.</p>
+                    <p>Creemos firmemente que cada perro merece una vida digna, llena de amor y cuidados. Hasta la fecha, hemos logrado encontrar hogar a más de 500 perros y seguimos trabajando cada día para salvar más vidas.</p>
+                    <a href="public/ven-y-conocenos.html" class="btn btn-primary">Conoce más sobre nosotros</a>
+                </div>
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Voluntarios del refugio con perros rescatados">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="section-title">¿Cómo Puedes Ayudar?</h2>
+            <div class="cta-cards">
+                <div class="cta-card">
+                    <div class="cta-icon"><i class="fas fa-home"></i></div>
+                    <h3>Adopta</h3>
+                    <p>Dale un hogar permanente a un perro rescatado. Todos nuestros animales están esterilizados, vacunados y desparasitados.</p>
+                    <a href="#adoptar" class="btn btn-primary">Conoce a nuestros perros</a>
+                </div>
+                <div class="cta-card">
+                    <div class="cta-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Voluntariado</h3>
+                    <p>Únete a nuestro equipo de corazones grandes. Ayuda en el cuidado, paseos, limpieza o eventos de adopción.</p>
+                    <a href="#voluntariado" class="btn btn-primary">Únete como voluntario</a>
+                </div>
+                <div class="cta-card">
+                    <div class="cta-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Dona</h3>
+                    <p>Tu apoyo económico permite cubrir gastos veterinarios, alimentación y mantenimiento del refugio.</p>
+                    <a href="#donar" class="btn btn-primary">Haz una donación</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANIMALES SECTION -->
+    <section class="animals" id="adoptar">
+        <div class="container">
+            <h2 class="section-title">Ellos Te Esperan</h2>
+            <p style="text-align: center; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Estos son algunos de nuestros peludos que buscan una familia. Todos están listos para llenar tu hogar de amor y alegría.</p>
+            
+            <div class="animal-grid">
+                <!-- Perro 1 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1554456854-55a089fd4cb2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luna, perra mestiza">
+                    </div>
+                    <div class="animal-info">
+                        <h3>Luna</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Hembra</span>
+                            <span class="animal-tag">2 años</span>
+                            <span class="animal-tag">Mediana</span>
+                        </div>
+                        <p>Luna es una perrita dulce y tranquila que adora los mimos. Se lleva bien con niños y otros perros.</p>
+                     <!--  <a href="#" class="btn btn-secondary btn-small">Conoce a Luna</a>-->
+                    </div>
+                </div>
+                
+                <!-- Perro 2 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rocky, perro mezcla labrador">
+                    </div>
+                    <div class="animal-info">
+                        <h3>Rocky</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Macho</span>
+                            <span class="animal-tag">3 años</span>
+                            <span class="animal-tag">Grande</span>
+                        </div>
+                        <p>Rocky es energético y le encanta jugar. Ideal para familias activas que disfruten de paseos al aire libre.</p>
+                        <!-- <a href="#" class="btn btn-secondary btn-small">Conoce a Rocky</a> -->
+                    </div>
+                </div>
+
+                <!-- Perro 3 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1518378188025-22bd89516ee2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Chispa, perra pequeña">
+                    </div>
+                    <div class="animal-info">
+                        <h3>Chispa</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Hembra</span>
+                            <span class="animal-tag">1 año</span>
+                            <span class="animal-tag">Pequeña</span>
+                        </div>
+                        <p>Chispa es una perrita juguetona y curiosa. Perfecta para departamentos por su tamaño pequeño.</p>
+                        <!-- <a href="#" class="btn btn-secondary btn-small">Conoce a Chispa</a> -->
+                    </div>
+                </div>
+                
+                <!-- Perro 4 -->
+                <div class="animal-card">
+                    <div class="animal-image">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6d03bde4ba04?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Max, perro adulto">
+                    </div>
+                    <div class="animal-info">
+                        <h3>Max</h3>
+                        <div class="animal-tags">
+                            <span class="animal-tag">Macho</span>
+                            <span class="animal-tag">7 años</span>
+                            <span class="animal-tag">Mediano</span>
+                        </div>
+                        <p>Max es un perro adulto tranquilo y agradecido. Busca un hogar tranquilo donde pasar sus años dorados.</p>
+                        <!-- <a href="#" class="btn btn-secondary btn-small">Conoce a Max</a> -->
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="#" class="btn btn-primary">Ver todos los perros en adopción</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HISTORIAS SECTION -->
+    <section class="stories">
+        <div class="container">
+            <h2 class="section-title">Finales Felices</h2>
+            <p style="text-align: center; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">Estas son algunas de las historias de éxito que nos motivan a seguir trabajando cada día.</p>
+            
+            <div class="stories-slider">
+                <!-- Historia 1 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Familia con perro adoptado">
+                    </div>
+                    <div class="story-content">
+                        <h3>Simón y la familia Rodríguez</h3>
+                        <p>"Simón llegó a nuestra familia hace 6 meses y ha cambiado nuestras vidas. Es el compañero perfecto para nuestros hijos. Gracias al refugio por su increíble trabajo."</p>
+                        <p class="story-author">- Familia Rodríguez</p>
+                    </div>
+                </div>
+                
+                <!-- Historia 2 -->
+                <div class="story-card">
+                    <div class="story-image">
+                        <img src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mujer con perro adoptado">
+                    </div>
+                    <div class="story-content">
+                        <h3>Lola y Carla</h3>
+                        <p>"Adoptar a Lola fue la mejor decisión. Después de un comienzo difícil, hoy es una perrita feliz y llena de energía. El proceso de adopción fue muy profesional y responsable."</p>
+                        <p class="story-author">- Carla Martínez</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER URGENTE 
+    <section class="urgent">
+        <div class="container">
+            <div class="urgent-banner">
+                <h2><i class="fas fa-exclamation-triangle"></i> ¡Ayuda Urgente!</h2>
+                <p><strong>Toby</strong> necesita una cirugía de cadera. Su costo es de $1,200. Cada donación, por pequeña que sea, nos acerca a poder operarlo y darle una vida sin dolor.</p>
+                <p style="margin: 20px 0;"><strong>Meta: $1,200 / Recaudado: $750</strong></p>
+                <div class="progress-bar" style="height: 20px; background-color: #e0e0e0; border-radius: 10px; margin: 20px 0; overflow: hidden;">
+                    <div style="height: 100%; width: 62.5%; background-color: var(--primary);"></div>
+                </div>
+                <a href="#donar" class="btn btn-primary">Dona para la cirugía de Toby</a>
+            </div>
+        </div>
+    </section>
+-->
+    <!-- COMO AYUDAR SECTION -->
+    <section class="help" id="donar">
+        <div class="container">
+            <h2 class="section-title">Otras Formas de Ayudar</h2>
+            <div class="help-options">
+                <div class="help-option">
+                    <h3><i class="fas fa-syringe"></i> Apadrina un Perro</h3>
+                    <p>Contribuye mensualmente con los gastos de un perro específico. Recibirás actualizaciones periódicas sobre su estado.</p>
+                </div>
+                <div class="help-option">
+                    <h3><i class="fas fa-shopping-cart"></i> Donaciones en Especie</h3>
+                    <p>Alimento, medicinas, cobijas, juguetes y productos de limpieza son siempre bienvenidos.</p>
+                </div>
+                <div class="help-option">
+                    <h3><i class="fas fa-home"></i> Hogar de Acogida</h3>
+                    <p>Ofrece un hogar temporal a un perro mientras encuentra su familia definitiva. Nosotros cubrimos todos los gastos.</p>
+                </div>
+                <div class="help-option">
+                    <h3><i class="fas fa-share-alt"></i> Difunde</h3>
+                    <p>Síguenos en redes sociales y comparte nuestras publicaciones. Ayúdanos a llegar a más personas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO SECTION -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            
+            <div class="contact-container">
+                <div class="contact-form">
+                    <!-- Comentario: Formulario con validación HTML (required). En producción reemplazar alert por envío real. -->
+                    <form id="contactForm" action="public/corr/contacto.php" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" class="form-control" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" class="form-control" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <select id="subject" class="form-control" required>
+                                <option value="">Selecciona un motivo</option>
+                                <option value="adopcion">Consulta sobre adopción</option>
+                                <option value="voluntariado">Interés en voluntariado</option>
+                                <option value="donacion">Información sobre donaciones</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" class="form-control" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>antolin del campo,el tirano, calle libertad</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+58 4221955860</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>josueoscar321@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h3>Horario de Atención</h3>
+                            <p>Lunes a Viernes: 9:00 - 18:00<br>Sábados: 10:00 - 14:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (cargado desde fragmento protegido) -->
+    <div id="site-footer"></div>
+    <script>
+        // Carga dinámica del footer desde el fragmento protegido
+        (function(){
+            fetch('public/footer.html')
+                .then(function(resp){ if(!resp.ok) throw new Error('No cargado'); return resp.text(); })
+                .then(function(html){ document.getElementById('site-footer').innerHTML = html; })
+                .catch(function(err){ console.error('No se pudo cargar el footer:', err); });
+        })();
+    </script>
+<script src="public/js/script.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,5 @@
+/* Estilos mínimos para el chat */
+.chat-message{padding:8px 12px;border-radius:8px;margin-bottom:8px;max-width:80%;}
+.chat-message.user{background:#e6fffa;align-self:flex-end;margin-left:auto}
+.chat-message.bot{background:#f1f5f9;color:#111}
+#chatBox{display:flex;flex-direction:column}
